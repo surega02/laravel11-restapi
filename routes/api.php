@@ -7,5 +7,4 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 
-//posts
-Route::apiResource('/posts', App\Http\Controllers\Api\PostController::class);
+Route::apiResource('v1/posts', App\Http\Controllers\Api\PostController::class);
