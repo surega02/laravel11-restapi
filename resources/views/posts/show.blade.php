@@ -12,6 +12,7 @@
         <p style="font-size: 1.2em; margin-bottom: 10px;"><strong>Isi:</strong> {{ $post->content }}</p>
         <p style="font-size: 1.2em; margin-bottom: 10px;"><strong>Gambar:</strong></p>
         <img src="{{ $post->image }}" alt="Gambar Post" style="max-width: 300px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+
     </div>
 </body>
 </html>

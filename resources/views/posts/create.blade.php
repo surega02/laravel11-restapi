@@ -5,6 +5,8 @@
 </head>
 <body>
     <div class="container">
+        <a href="{{ route('posts.index') }}" style="display: inline-block; padding: 10px 20px; background-color: #4CAF50; color: white; text-decoration: none; border-radius: 4px; transition: background-color 0.3s;">Kembali ke Daftar Post</a>
+
         <h1>Tambah Post</h1>
         
         <form action="{{ route('posts.store') }}" method="POST" enctype="multipart/form-data" class="post-form">
@@ -30,7 +32,6 @@
         </form>
     </div>
     
-    <a href="{{ route('posts.index') }}">Kembali ke Daftar Post</a>
 </body>
 </html>
 
@@ -45,7 +46,7 @@
             margin-bottom: 20px;
         }
         .post-form {
-            max-width: 600px;
+            /* max-width: 600px; */
             margin: 20px auto;
             padding: 20px;
             background: #f9f9f9;

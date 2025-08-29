@@ -7,7 +7,7 @@
     <div class="container">
         <h1>Daftar Post</h1>
         {{-- <a href="{{ route('posts.create') }}" class="btn-add">Tambah Post Baru</a> --}}
-        <a href="#" class="btn-add">Tambah Post Baru</a>
+        <a href="{{ route('posts.create') }}" class="btn-add">Tambah Post Baru</a>
         
         <ul class="post-list">
             @foreach($posts as $post)
